@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Betancourt — Editor de Video</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="resplandor-cursor" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a href="#inicio" class="logo">LB<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Navegación principal">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#skills">Skills</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto" class="nav-cta">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO EXACTO A LA BASE -->
+        <section id="inicio" class="hero">
+            <span class="badge-disponible"><i class="dot" aria-hidden="true"></i> Disponible para proyectos</span>
+
+            <h1 class="hero-titulo">
+                <span class="linea-blanca">Luis</span>
+                <span class="linea-purpura">Betancourt</span>
+            </h1>
+
+            <p class="hero-sub">
+                Editor de video que convierte<br>
+                <em>ideas en contenido que vende.</em>
+            </p>
+
+            <p class="hero-ubicacion">📍 Venezuela</p>
+
+            <div class="hero-actions">
+                <a
+                    href="https://wa.me/584000000000?text=Hola%20Luis%2C%20quiero%20trabajar%20contigo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-whatsapp"
+                >
+                    WhatsApp
+                </a>
+                <a href="#portfolio" class="btn-portfolio">Ver portfolio</a>
+            </div>
+
+            <a href="#sobre-mi" class="scroll-indicator">SCROLL</a>
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section id="sobre-mi" class="seccion">
+            <p class="eyebrow">/ Sobre mí</p>
+
+            <div class="metricas-fila">
+                <div class="metrica-card">
+                    <strong>+3</strong>
+                    <span>Años de experiencia</span>
+                </div>
+                <div class="metrica-card">
+                    <strong>50+</strong>
+                    <span>Proyectos entregados</span>
+                </div>
+            </div>
+
+            <div class="sobre-grid">
+                <div class="sobre-texto">
+                    <h2>Edito para que tu audiencia se quede.</h2>
+                    <p>
+                        Soy Luis Betancourt, editor de video enfocado en contenido para redes sociales, YouTube y publicidad digital. Trabajo con marcas y creadores que quieren escalar su presencia online sin sacrificar calidad.
+                    </p>
+                    <p>
+                        Mi enfoque no es solo "cortar y pegar": analizo la retención, el ritmo narrativo y el impacto emocional de cada pieza para que cada segundo cuente.
+                    </p>
+                </div>
+
+                <div class="beneficios-col">
+                    <article class="beneficio-card">
+                        <strong>↑ 40%</strong>
+                        <span>Mejora en retención promedio</span>
+                    </article>
+                    <article class="beneficio-card">
+                        <strong>24h</strong>
+                        <span>Tiempo de entrega express</span>
+                    </article>
+                    <article class="beneficio-card">
+                        <strong>100%</strong>
+                        <span>Revisiones incluidas</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section id="portfolio" class="seccion">
+            <p class="eyebrow">/ Portfolio</p>
+
+            <div class="portfolio-head">
+                <h2>Trabajos seleccionados</h2>
+                <div class="filtros" role="tablist" aria-label="Filtrar portfolio">
+                    <button class="filtro-btn activo" data-filtro="verticales">Verticales / Reels</button>
+                    <button class="filtro-btn" data-filtro="horizontales">Horizontales</button>
+                    <button class="filtro-btn" data-filtro="disenos">Diseños</button>
+                </div>
+            </div>
+
+            <div class="grid-portfolio">
+                <article class="item-card" data-categoria="verticales">
+                    <div class="preview vertical"><span>Reel 9:16 — &lt;video&gt; o iframe</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">Instagram Reel</span>
+                        <h3>Animación "Creatividad"</h3>
+                        <p>Animación vertical con ritmo ágil, cortes limpios y subtítulos.</p>
+                    </div>
+                </article>
+
+                <article class="item-card" data-categoria="verticales">
+                    <div class="preview vertical"><span>Reel 9:16 — &lt;video&gt; o iframe</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">Reel Inmobiliario</span>
+                        <h3>Tour Visual con Trackeo</h3>
+                        <p>Trackeo de cámara, sfx seleccionados, transiciones y dinamismo.</p>
+                    </div>
+                </article>
+
+                <article class="item-card" data-categoria="verticales">
+                    <div class="preview vertical"><span>Reel 9:16 — &lt;video&gt; o iframe</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">Meta Ads</span>
+                        <h3>Spot de Alto Impacto</h3>
+                        <p>Subtítulos animados, b-rolls, máscaras, light leaks y audio limpio.</p>
+                    </div>
+                </article>
+
+                <article class="item-card" data-categoria="verticales">
+                    <div class="preview vertical"><span>Reel 9:16 — &lt;video&gt; o iframe</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">Reel Promocional</span>
+                        <h3>Campaña de Negocio</h3>
+                        <p>Zoom in/out, efectos especiales y retención desde el segundo 1.</p>
+                    </div>
+                </article>
+
+                <article class="item-card oculto" data-categoria="horizontales">
+                    <div class="preview horizontal"><span>YouTube 16:9 — &lt;video&gt; o iframe</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">YouTube</span>
+                        <h3>Biografía Narrativa</h3>
+                        <p>Edición narrativa con clips, ritmo constante y transiciones.</p>
+                    </div>
+                </article>
+
+                <article class="item-card oculto" data-categoria="horizontales">
+                    <div class="preview horizontal"><span>YouTube 16:9 — &lt;video&gt; o iframe</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">YouTube</span>
+                        <h3>Historia &amp; Documental</h3>
+                        <p>Diseñado desde 0 con gráfica de apoyo y mezcla de audio.</p>
+                    </div>
+                </article>
+
+                <article class="item-card oculto" data-categoria="disenos">
+                    <div class="preview horizontal"><span>Thumbnail 1280x720 — &lt;img&gt;</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">Thumbnail</span>
+                        <h3>Thumbnail YouTube — Alto CTR</h3>
+                        <p>Composición clara, texto directo y contraste para el feed.</p>
+                    </div>
+                </article>
+
+                <article class="item-card oculto" data-categoria="disenos">
+                    <div class="preview horizontal"><span>Thumbnail 1280x720 — &lt;img&gt;</span></div>
+                    <div class="item-info">
+                        <span class="etiqueta">Thumbnail</span>
+                        <h3>Portada de Serie</h3>
+                        <p>Recorte limpio, color balanceado y jerarquía visual.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="seccion">
+            <p class="eyebrow">/ Skills</p>
+            <h2>Herramientas &amp; Habilidades</h2>
+
+            <div class="skills-layout">
+                <div class="caja-morada">
+                    <h3>Competencias</h3>
+                    <div class="skill-fila">
+                        <div class="skill-top"><span>Edición de Video</span><span>95%</span></div>
+                        <div class="skill-barra"><div class="skill-relleno" data-pct="95%"></div></div>
+                    </div>
+                    <div class="skill-fila">
+                        <div class="skill-top"><span>Motion Graphics</span><span>80%</span></div>
+                        <div class="skill-barra"><div class="skill-relleno" data-pct="80%"></div></div>
+                    </div>
+                    <div class="skill-fila">
+                        <div class="skill-top"><span>Storytelling</span><span>90%</span></div>
+                        <div class="skill-barra"><div class="skill-relleno" data-pct="90%"></div></div>
+                    </div>
+                    <div class="skill-fila">
+                        <div class="skill-top"><span>Color Grading</span><span>85%</span></div>
+                        <div class="skill-barra"><div class="skill-relleno" data-pct="85%"></div></div>
+                    </div>
+                    <div class="skill-fila">
+                        <div class="skill-top"><span>Sound Design</span><span>75%</span></div>
+                        <div class="skill-barra"><div class="skill-relleno" data-pct="75%"></div></div>
+                    </div>
+                </div>
+
+                <div class="caja-morada">
+                    <h3>Herramientas</h3>
+                    <div class="herramientas-grid">
+                        <div class="herramienta-card"><span class="sigla">Pr</span><strong>Premiere Pro</strong></div>
+                        <div class="herramienta-card"><span class="sigla">Ae</span><strong>After Effects</strong></div>
+                        <div class="herramienta-card"><span class="sigla">Da</span><strong>DaVinci Resolve</strong></div>
+                        <div class="herramienta-card"><span class="sigla">Cc</span><strong>CapCut</strong></div>
+                        <div class="herramienta-card"><span class="sigla">Ai</span><strong>Illustrator</strong></div>
+                        <div class="herramienta-card"><span class="sigla">Ps</span><strong>Photoshop</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion">
+            <p class="eyebrow">/ Servicios</p>
+            <h2>Qué puedo hacer por vos</h2>
+
+            <div class="servicios-grid">
+                <article class="servicio-card">
+                    <h3>Edición para YouTube</h3>
+                    <p>Videos largos, vlogs, tutoriales y podcasts editados con ritmo profesional, gráficas y subtítulos.</p>
+                    <span class="pill-tag">Desde 1 video/semana</span>
+                </article>
+                <article class="servicio-card">
+                    <h3>Reels &amp; Shorts</h3>
+                    <p>Contenido vertical para Instagram, TikTok y YouTube Shorts. Tendencias y subtítulos que enganchen.</p>
+                    <span class="pill-tag">Pack de 8/15/30 reels</span>
+                </article>
+                <article class="servicio-card">
+                    <h3>Ads &amp; Publicidad</h3>
+                    <p>Spots de 15, 30 y 60 segundos para Meta Ads, Google Ads y campañas pagas.</p>
+                    <span class="pill-tag">Entrega express 24hs</span>
+                </article>
+                <article class="servicio-card">
+                    <h3>Diseño de Thumbnails</h3>
+                    <p>Portadas de YouTube con alto CTR. Texto impactante y composición atractiva.</p>
+                    <span class="pill-tag">Desde 5 thumbnails</span>
+                </article>
+                <article class="servicio-card">
+                    <h3>Edición de Podcast</h3>
+                    <p>Limpieza de audio, cortes de silencios, clips destacados y portadas incluidas.</p>
+                    <span class="pill-tag">Por episodio o mensual</span>
+                </article>
+                <article class="servicio-card destacado">
+                    <span class="badge-top">🔥 Más elegido</span>
+                    <h3>Pack Mensual Completo</h3>
+                    <p>Servicio all-in: YouTube + Reels + Thumbnails + Estrategia de contenido.</p>
+                    <a href="https://wa.me/584000000000?text=Hola%20Luis%2C%20me%20interesa%20el%20Pack%20Mensual%20Completo" target="_blank" rel="noopener noreferrer" class="btn-mini">Consultar pack</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion contacto-box">
+            <p class="eyebrow">/ Contacto</p>
+            <h2>¿Listo para crear algo increíble?</h2>
+            <p class="contacto-texto">
+                Contame tu proyecto, el formato y la frecuencia que necesitás. Te respondo en menos de 24 horas.
+            </p>
+            <div class="hero-actions">
+                <a href="https://wa.me/584000000000?text=Hola%20Luis%2C%20quiero%20trabajar%20contigo" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp</a>
+                <a href="mailto:contacto@luisbetancourt.com" class="btn-portfolio">Agendar una reunión</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">
+            <a href="#inicio" class="logo">LB<span>.</span></a>
+            <p>© 2026 Luis Betancourt — Editor de Video · Venezuela</p>
+        </div>
+        <div class="footer-links">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#skills">Skills</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
